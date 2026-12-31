@@ -62,3 +62,7 @@ import hero from '../assets/images/fp-hero.jpg';
 ### Deployment
 
 GitHub Actions workflow (`.github/workflows/jekyll-gh-pages.yml`) runs `npm ci && npm run build` and deploys `dist/` to GitHub Pages on every push to `master`.
+
+### Planning notes
+
+This repo also holds planning for the organization's future direction, in `planning/`. That folder is gitignored because this repo is public: never commit it, or copy its contents into `src/`, `public/` or any tracked file. Leave names, email addresses and account numbers out of the notes.

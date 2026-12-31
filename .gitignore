@@ -34,3 +34,6 @@ _site/
 *.swp
 *.vi
 *~
+
+# Private planning notes (this repo is public)
+/planning/
