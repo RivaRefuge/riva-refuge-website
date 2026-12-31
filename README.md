@@ -15,7 +15,7 @@ npm run build    # builds to dist/
 ## Stack
 
 - [Astro 5](https://astro.build) — static site generator
-- [Bootstrap 5.3.2](https://getbootstrap.com) — CSS framework (CDN)
+- Plain CSS (`public/css/rr-custom.css`), no framework
 - [Font Awesome 6.4.0](https://fontawesome.com) — icons (CDN)
 - GitHub Pages — hosting
 - GitHub Actions — CI/CD
